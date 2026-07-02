@@ -3,7 +3,7 @@ import { CloudflareAdapter } from "elysia/adapter/cloudflare-worker"
 import { jwt } from "@elysiajs/jwt"
 import { env } from "./env"
 import { db } from "./db"
-import { users } from "./db/schema"
+import { users } from "@time-tracker/shared"
 
 // Get JWT secret from env at module init
 const JWT_SECRET = env.JWT_SECRET

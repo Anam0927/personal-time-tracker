@@ -1,1 +1,1 @@
-export const shared = "stub"
+export * from "./db"

@@ -15,10 +15,20 @@
     "lint:fix": "oxlint --fix .",
     "test": "echo 'no tests'",
     "format": "oxfmt .",
-    "format:check": "oxfmt --check ."
+    "format:check": "oxfmt --check .",
+    "db:generate": "drizzle-kit generate --config drizzle.config.ts",
+    "db:push": "drizzle-kit push --config drizzle.config.ts",
+    "db:introspect": "drizzle-kit introspect --config drizzle.config.ts",
+    "db:drop": "drizzle-kit drop --config drizzle.config.ts",
+    "db:check": "drizzle-kit check --config drizzle.config.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.2"
   },
   "devDependencies": {
     "@time-tracker/typescript-config": "workspace:*",
+    "@types/node": "^22",
+    "drizzle-kit": "^0.31.10",
     "typescript": "catalog:"
   }
 }
